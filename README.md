@@ -58,24 +58,9 @@ Também: Assembly (MASM x64), C++, AutoLISP, React Native, OpenCV, Tekla Open AP
 - Modularização de uma base grande em bibliotecas reutilizáveis (núcleo, CAD/CAM, IFC, banco de dados, SAP, PGO), com migração para projetos SDK-style e multi-target (.NET Framework / .NET 8).
 - Integração com SAP, geração de relatórios/PDF, importadores de dados de fabricação e automações de CAD.
 
-## Projetos de destaque
+## Projetos
 
-A maior parte do meu trabalho profissional está em repositórios privados. Os públicos mostram parte do que faço:
-
-| Projeto | Descrição |
-|---|---|
-| [**DLM.CAM.Viewer**](https://github.com/xaotix/DLM.CAM.Viewer) | Visualizador 3D de arquivos CAM (C#) |
-| [**DLM.TeklaAPI**](https://github.com/xaotix/DLM.TeklaAPI) | API de conexão com o Tekla Structures |
-| [**DLM.DB**](https://github.com/xaotix/DLM.DB) | Biblioteca que simplifica o CRUD em aplicações .NET desktop |
-| [**DLM.BethesdaSaveEditor**](https://github.com/xaotix/DLM.BethesdaSaveEditor) | Editor de saves de jogos Bethesda |
-| [**IOT**](https://github.com/xaotix/IOT) | Arquitetura Edge/Fog/Nuvem para monitorar temperatura na entrada de estabelecimentos |
-| [**AMD64_Assembly_MASM**](https://github.com/xaotix/AMD64_Assembly_MASM) | Exemplos de funções em Assembly x64 |
-| [**RenomearRecursivo**](https://github.com/xaotix/RenomearRecursivo) | Renomeia arquivos e pastas recursivamente, removendo caracteres especiais |
-| [**Api_NetCore**](https://github.com/xaotix/Api_NetCore) / [**WEBAPI_MySQL**](https://github.com/xaotix/WEBAPI_MySQL) | APIs .NET Core com retorno JSON sobre MySQL |
-| [**opencv**](https://github.com/xaotix/opencv) | Exemplos de visão computacional com OpenCV em Python |
-| [**copa-do-brasil**](https://github.com/xaotix/copa-do-brasil) · [**trabalho-amigos-mapa**](https://github.com/xaotix/trabalho-amigos-mapa) | Apps React Native (API de futebol; mapa de amigos com Firebase) |
-
-### Ecossistema privado (resumo)
+A maior parte do meu trabalho profissional está em repositórios privados. Resumo do ecossistema:
 
 - **Núcleo e bibliotecas:** `DLM.Core`, `DLM.dbase`, `DLM.encoder`, `DLM.Geometrics`, `DLM.NetDxf`, `DLM.IFCEngine`, `DLM.CAM`, `DLM.sap`
 - **Aplicações de engenharia:** modelagem e lançamento de estruturas, Medajoist (treliças), Purlin (terças), PlacaBase, Portão
