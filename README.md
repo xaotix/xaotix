@@ -2,76 +2,89 @@
 
 # Daniel L.M.
 
-### Desenvolvedor de Software · Automação de Engenharia · CAD/CAM · Integração ERP
-
-Desenvolvedor na **Medabil** (estruturas metálicas), criando software sob medida que liga engenharia, orçamento, fabricação e ERP.
+### Desenvolvedor de Software · Construção Civil e Estruturas Metálicas
+**Integração SAP · ABAP certificado · Plugins BIM/CAD · Desktop e Web**
 
 [![Site](https://img.shields.io/badge/site-daniel.app.br-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://daniel.app.br)
-![Localização](https://img.shields.io/badge/Brasil-009C3B?style=for-the-badge&logo=googlemaps&logoColor=white)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-xaotix-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://br.linkedin.com/in/xaotix)
+![Brasil](https://img.shields.io/badge/Brasil-009C3B?style=for-the-badge&logo=googlemaps&logoColor=white)
 
 </div>
 
 ---
 
-## Sobre mim
+## Sobre
 
-Trabalho com desenvolvimento de software para a indústria de **estruturas metálicas**: ferramentas de modelagem e lançamento, leitura e geração de arquivos CAD/CAM/IFC, cálculo estrutural, orçamentação e integração com **SAP**. Também mantenho a infraestrutura própria (servidor Linux, serviços web e automações) em que esses sistemas e meus projetos pessoais rodam.
+Desenvolvo software para a indústria da construção civil, com foco em soluções desktop e aplicações web. Minha especialidade é conectar o **ERP SAP** aos sistemas de projeto e produção e transformar processos manuais em soluções completas de automação.
 
-Gosto de transformar processos manuais e planilhas em aplicações confiáveis, com bibliotecas reutilizáveis, arquitetura limpa e boa documentação.
+Também crio plugins e automações para modelagem 3D, para que o trabalho de engenharia seja mais rápido, padronizado e confiável.
 
-## Áreas de atuação
+Comecei na engenharia, como projetista de estruturas metálicas, e depois passei para o desenvolvimento. Por isso meu código nasce do conhecimento do processo real, da modelagem à fabricação.
 
-| Área | O que faço |
-|---|---|
-| **Engenharia & CAD/CAM** | Leitura/geração de DXF, IFC, NC1 e DSTV; visualização 3D; automações em AutoCAD (AutoLISP) e integração com Tekla |
-| **Orçamento & Comercial** | Sistemas de orçamentos, formação de preço, propostas comerciais e emissão de documentos |
-| **Integração corporativa** | Conexão com SAP (SAP GUI Scripting), bancos MySQL/SQLite/DBF, notas fiscais e importadores |
-| **Cálculo estrutural** | Dimensionamento de perfis, treliças e placas base, com relatórios em PDF |
-| **Plataforma & Web** | APIs .NET, aplicações ASP.NET, painéis de monitoramento e editor IFC no navegador |
-| **Infraestrutura** | Servidor Linux, nginx, serviços systemd, backups, automações e *self-hosting* |
+## Destaques
 
-## Stack
-
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET_Framework_%7C_.NET_8+-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![WPF](https://img.shields.io/badge/WPF-0078D4?style=flat-square&logo=windows&logoColor=white)
-![ASP.NET](https://img.shields.io/badge/ASP.NET-5C2D91?style=flat-square&logo=dotnet&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![nginx](https://img.shields.io/badge/nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-Também: Assembly (MASM x64), C++, AutoLISP, React Native, OpenCV, Tekla Open API, SAP GUI Scripting, Helix Toolkit, Clipper2.
+- **SAP ABAP certificado.** Desenvolvo programas, relatórios e módulos de função em ABAP, além de integrações bidirecionais com RFC e SAPFEWSELib.
+- **Desenvolvedor da suíte [Construchain](https://construchain.com.br)**, incluindo os plugins para **Autodesk Navisworks**.
+- **Mais de 13 anos como desenvolvedor** na Medabil, onde estou desde 2008. Antes disso, atuei por mais de 5 anos como projetista estrutural.
+- **Plataformas completas de gestão e trabalho** para vários setores da empresa, do orçamento à produção.
 
 ## Experiência
 
-**Medabil** — Desenvolvedor de Software · *atual*
-- Desenvolvimento e evolução de um ecossistema de aplicações desktop (WPF) e web para engenharia, orçamento, produção e controle de obras.
-- Modularização de uma base grande em bibliotecas reutilizáveis (núcleo, CAD/CAM, IFC, banco de dados, SAP, PGO), com migração para projetos SDK-style e multi-target (.NET Framework / .NET 8).
-- Integração com SAP, geração de relatórios/PDF, importadores de dados de fabricação e automações de CAD.
+### Medabil · Desenvolvedor de Software
+*out. 2013 – atual*
 
-## Projetos
+Concebo, desenvolvo e implanto soluções para a indústria, trabalhando com todas as áreas da empresa e treinando os usuários.
 
-A maior parte do meu trabalho profissional está em repositórios privados. Resumo do ecossistema:
+- **Desktop:** aplicações em C#/.NET, VB e C++ (WPF e WinForms) para automação de projetos, cálculo estrutural e geração de programas de máquina CNC.
+- **Integração SAP:** conexões bidirecionais entre o SAP e softwares de projeto como Tekla, SDS e TecnoMetal, usando RFC e SAPFEWSELib.
+- **ABAP:** programas, relatórios e módulos de função no ERP SAP.
+- **Web e mobile:** aplicações com ASP.NET, JavaScript, React e .NET.
+- **APIs:** serviços REST com .NET Core e JavaScript.
+- **Banco de dados:** modelagem e administração de Oracle MySQL.
+- **Plugins:** AutoCAD, Navisworks, MBS, SDS, Siemens NX e Tekla.
+- **Servidores:** manutenção e gestão de servidores Windows com IIS.
+- **Engenharia:** conhecimento sólido em projetos de estruturas metálicas, estudos de melhoria de produto e análise de viabilidade de softwares de mercado para adoção na empresa.
 
-- **Núcleo e bibliotecas:** `DLM.Core`, `DLM.dbase`, `DLM.encoder`, `DLM.Geometrics`, `DLM.NetDxf`, `DLM.IFCEngine`, `DLM.CAM`, `DLM.sap`
-- **Aplicações de engenharia:** modelagem e lançamento de estruturas, Medajoist (treliças), Purlin (terças), PlacaBase, Portão
-- **Comercial e gestão:** PGO (orçamentos e formação de preço), Proposta Comercial, Nota Fiscal, PMP
-- **Web:** editor IFC no navegador, painel de monitoramento do servidor
+### Medabil · Projetista Estrutural *(Civil Structural Designer)*
+*jun. 2008 – out. 2013*
+
+Modelagem de projetos de edifícios em estruturas metálicas.
+
+## Tecnologias
+
+| Área | Ferramentas |
+|---|---|
+| **Linguagens** | C#, VB, C++, ABAP, JavaScript, TypeScript, Python, PHP, SQL, PowerShell, Bash, AutoLISP |
+| **Desktop** | .NET Framework e .NET 8+, WPF, WinForms |
+| **Web e mobile** | ASP.NET, .NET Core, React, React Native, APIs REST |
+| **SAP** | ABAP, RFC, módulos de função, SAP GUI Scripting (SAPFEWSELib) |
+| **BIM e CAD** | Navisworks, Tekla, AutoCAD, SDS, MBS, Siemens NX, IFC, DXF, NC1/DSTV |
+| **Dados** | MySQL, Oracle, SQLite, MongoDB, DBF |
+| **Infraestrutura** | Windows IIS, Linux, nginx, systemd, Git |
+
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![SAP](https://img.shields.io/badge/SAP_ABAP-0FAAFF?style=flat-square&logo=sap&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+## Trabalho atual
+
+Meus sistemas profissionais estão em repositórios privados, organizados como um ecossistema de bibliotecas e aplicações:
+
+- **Bibliotecas:** núcleo, banco de dados, CAD/CAM, geometria, IFC e integração SAP.
+- **Engenharia:** modelagem e lançamento de estruturas, dimensionamento de treliças, terças e placas base.
+- **Comercial e gestão:** orçamentos e formação de preço, propostas comerciais, notas fiscais e planejamento de produção.
+- **BIM:** plugins para Navisworks (Construchain).
+- **Web:** editor IFC no navegador e painéis de monitoramento.
 
 ## Contato
 
+- LinkedIn: [br.linkedin.com/in/xaotix](https://br.linkedin.com/in/xaotix)
 - Site: [daniel.app.br](https://daniel.app.br)
-- GitHub: [@xaotix](https://github.com/xaotix)
-
-<div align="center">
-<sub>Aberto a conversar sobre automação de engenharia, CAD/CAM e integração de sistemas.</sub>
-</div>
