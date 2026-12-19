@@ -1,11 +1,16 @@
 <div align="center">
 
+<a href="https://daniel.app.br"><img src="img/banner.svg" alt="DLM Software · daniel.app.br" width="880"></a>
+
+## 👉 [**Acesse meu site: daniel.app.br**](https://daniel.app.br) 👈
+*Um galpão metálico 3D interativo com meu currículo e projetos.*
+
 # Daniel L.M.
 
 ### Desenvolvedor de Software · Construção Civil e Estruturas Metálicas
-**Integração SAP · ABAP certificado · Plugins BIM/CAD · Desktop e Web**
+**Integração SAP · ABAP certificado · Modelagem paramétrica e CAD/CAM · Desktop e Web**
 
-[![Site](https://img.shields.io/badge/site-daniel.app.br-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://daniel.app.br)
+[![Site](https://img.shields.io/badge/site-daniel.app.br-3B82F6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://daniel.app.br)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-xaotix-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://br.linkedin.com/in/xaotix)
 [![Brasil](https://img.shields.io/badge/Brasil-009C3B?style=for-the-badge&logo=googlemaps&logoColor=white)](https://www.google.com/maps/place/Brasil)
 

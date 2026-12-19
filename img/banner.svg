@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 260" width="880" height="260" role="img" aria-label="DLM Software - daniel.app.br">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#05070a"/><stop offset="1" stop-color="#0a1a33"/></linearGradient>
+<pattern id="gr" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#16212f" stroke-width="1"/></pattern></defs>
+<rect width="880" height="260" rx="16" fill="url(#bg)"/><rect width="880" height="260" rx="16" fill="url(#gr)" opacity=".7"/>
+<g transform="translate(60,52) scale(1.9)"><path d="M15 3 L3 24 L15 45" fill="none" stroke="#3b82f6" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M45 3 L57 24 L45 45" fill="none" stroke="#3b82f6" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path fill="#fff" d="M20 8h20v5.5h-7.2v21H40V40H20v-5.5h7.2v-21H20z"/></g>
+<text x="205" y="112" font-family="Inter,'Segoe UI',Arial,sans-serif" font-weight="800" font-size="58" letter-spacing="3" fill="#fff">DLM</text>
+<text x="208" y="146" font-family="Inter,'Segoe UI',Arial,sans-serif" font-weight="600" font-size="22" letter-spacing="11" fill="#3b82f6">SOFTWARE</text>
+<text x="60" y="206" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="20" fill="#93a4bb">Do projeto estrutural ao código · 20+ anos programando</text>
+<rect x="560" y="186" width="260" height="46" rx="23" fill="#3b82f6"/><text x="690" y="216" text-anchor="middle" font-family="Inter,'Segoe UI',Arial,sans-serif" font-weight="700" font-size="20" fill="#fff">Acessar daniel.app.br →</text>
+</svg>
