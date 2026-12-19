@@ -2,6 +2,8 @@
 
 <img src="img/banner.svg" alt="DLM Software" width="880">
 
+<a href="https://xaotix.github.io"><img src="img/preview-3d.gif" alt="Meu site: um galpão metálico 3D interativo (clique para abrir)" width="560"></a>
+
 
 # Daniel L.M.
 
