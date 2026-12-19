@@ -3,6 +3,8 @@
 <a href="https://daniel.app.br"><img src="img/banner.svg" alt="DLM Software · daniel.app.br" width="880"></a>
 
 ## 👉 [**Acesse meu site: daniel.app.br**](https://daniel.app.br) 👈
+
+<a href="https://daniel.app.br"><img src="img/preview-3d.gif" alt="Prévia do site em 3D: um galpão metálico interativo" width="560"></a>
 *Um galpão metálico 3D interativo com meu currículo e projetos.*
 
 # Daniel L.M.
