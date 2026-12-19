@@ -1,18 +1,13 @@
 <div align="center">
 
-<a href="https://xaotix.github.io"><img src="img/banner.svg" alt="DLM Software · xaotix.github.io" width="880"></a>
+<img src="img/banner.svg" alt="DLM Software" width="880">
 
-## 👉 [**Acesse meu site: xaotix.github.io**](https://xaotix.github.io) 👈
-
-<a href="https://xaotix.github.io"><img src="img/preview-3d.gif" alt="Prévia do site em 3D: um galpão metálico interativo" width="560"></a>
-*Um galpão metálico 3D interativo com meu currículo e projetos.*
 
 # Daniel L.M.
 
 ### Desenvolvedor de Software · Construção Civil e Estruturas Metálicas
 **Integração SAP · ABAP certificado · Modelagem paramétrica e CAD/CAM · Desktop e Web**
 
-[![Site](https://img.shields.io/badge/site-xaotix.github.io-3B82F6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://xaotix.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-xaotix-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://br.linkedin.com/in/xaotix)
 [![Brasil](https://img.shields.io/badge/Brasil-009C3B?style=for-the-badge&logo=googlemaps&logoColor=white)](https://www.google.com/maps/place/Brasil)
 
