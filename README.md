@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 <a href="https://xaotix.github.io"><img src="img/banner.svg" alt="DLM Software · abrir meu site" width="880"></a>
 
@@ -27,7 +27,7 @@ Comecei na engenharia, como projetista de estruturas metálicas, e depois passei
 ## Destaques
 
 - **SAP ABAP certificado.** Desenvolvo programas, relatórios e módulos de função em ABAP, além de integrações bidirecionais com RFC e SAPFEWSELib.
-- **Desenvolvedor da suíte [Construchain](https://construchain.com.br)**, incluindo os plugins para **Autodesk Navisworks**.
+- **Desenvolvedor da suíte [Construchain](https://construchain.com.br)**, incluindo plugins para **Autodesk Navisworks, Revit e Tekla Structures**.
 - **Mais de 13 anos como desenvolvedor** na Medabil, onde estou desde 2008. Antes disso, atuei por mais de 5 anos como projetista estrutural.
 - **Plataformas completas de gestão e trabalho** para vários setores da empresa, do orçamento à produção.
 
@@ -44,7 +44,7 @@ Concebo, desenvolvo e implanto soluções para a indústria, trabalhando com tod
 - **Web e mobile:** aplicações com ASP.NET, JavaScript, React e .NET.
 - **APIs:** serviços REST com .NET Core e JavaScript.
 - **Banco de dados:** modelagem e administração de Oracle MySQL.
-- **Plugins:** AutoCAD, Navisworks, MBS, SDS, Siemens NX e Tekla.
+- **Plugins:** AutoCAD, Navisworks, Revit, Tekla, MBS, SDS e Siemens NX.
 - **Servidores:** manutenção e gestão de servidores Windows com IIS.
 - **Engenharia:** conhecimento sólido em projetos de estruturas metálicas, estudos de melhoria de produto e análise de viabilidade de softwares de mercado para adoção na empresa.
 
@@ -61,7 +61,7 @@ Modelagem de projetos de edifícios em estruturas metálicas.
 | **Desktop** | .NET Framework e .NET 8+, WPF, WinForms |
 | **Web e mobile** | ASP.NET, .NET Core, React, React Native, APIs REST |
 | **SAP** | ABAP, RFC, módulos de função, SAP GUI Scripting (SAPFEWSELib) |
-| **BIM e CAD** | Navisworks, Tekla, AutoCAD, SDS, MBS, Siemens NX, IFC, DXF, NC1/DSTV |
+| **BIM e CAD** | Navisworks, Revit, Tekla, AutoCAD, SDS, MBS, Siemens NX, IFC, DXF, DWG, NC1/DSTV |
 | **Dados** | MySQL, Oracle, SQLite, MongoDB, DBF |
 | **Infraestrutura** | Windows IIS, Linux, nginx, systemd, Git |
 
@@ -81,11 +81,11 @@ Modelagem de projetos de edifícios em estruturas metálicas.
 
 Meus sistemas profissionais estão em repositórios privados, organizados como um ecossistema de bibliotecas e aplicações:
 
-- **Bibliotecas:** núcleo, banco de dados, CAD/CAM, geometria, IFC e integração SAP.
-- **Engenharia:** modelagem e lançamento de estruturas, dimensionamento de treliças, terças e placas base.
+- **Bibliotecas:** núcleo, interface WPF, banco de dados, CAD/CAM, geometria 2D/3D, motor IFC, decodificação DWG, automação/IA e integração SAP.
+- **Engenharia e modelagem paramétrica:** motores 3D para lançamento de galpões, pórticos metálicos, treliças, terças, placas base e visualização/edição IFC e DWG.
 - **Comercial e gestão:** orçamentos e formação de preço, propostas comerciais, notas fiscais e planejamento de produção.
-- **BIM:** plugins para Navisworks (Construchain).
-- **Web:** editor IFC no navegador e painéis de monitoramento.
+- **BIM:** plugins para Navisworks, Revit e Tekla (Construchain).
+- **Web e APIs:** editor IFC no navegador, APIs REST (.NET 8) e painéis de monitoramento.
 
 ## Contato
 
