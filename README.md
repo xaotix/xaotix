@@ -2,8 +2,6 @@
 
 <a href="https://xaotix.github.io"><img src="img/banner.svg" alt="DLM Software · abrir meu site" width="880"></a>
 
-
-
 # Daniel L.M.
 
 ### Desenvolvedor de Software · Construção Civil e Estruturas Metálicas
