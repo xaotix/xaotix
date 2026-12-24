@@ -85,6 +85,12 @@ Meus sistemas profissionais estão em repositórios privados, organizados como u
 - **BIM:** plugins para Navisworks, Revit e Tekla (Construchain).
 - **Web e APIs:** editor IFC no navegador, APIs REST (.NET 8) e painéis de monitoramento.
 
+<div align="center">
+
+<a href="img/mapa-projetos.svg"><img src="img/mapa-projetos.svg" alt="Mapa dos meus projetos e das dependências entre eles" width="880"></a>
+
+</div>
+
 ## Contato
 
 - LinkedIn: [br.linkedin.com/in/xaotix](https://br.linkedin.com/in/xaotix)
