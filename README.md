@@ -79,11 +79,11 @@ Modelagem de projetos de edifícios em estruturas metálicas.
 
 Meus sistemas profissionais estão em repositórios privados, organizados como um ecossistema de bibliotecas e aplicações:
 
-- **Bibliotecas:** núcleo, interface WPF, banco de dados, CAD/CAM, geometria 2D/3D, motor IFC, decodificação DWG, automação/IA e integração SAP.
-- **Engenharia e modelagem paramétrica:** motores 3D para lançamento de galpões, pórticos metálicos, treliças, terças, placas base e visualização/edição IFC e DWG.
+- **Bibliotecas:** núcleo, interface WPF, banco de dados, CAD/CAM, geometria 2D/3D, núcleo 3D unificado, motor IFC, decodificação DWG, detalhamento de fabricação, automação/IA e integração SAP.
+- **Engenharia e modelagem paramétrica:** motores 3D para lançamento de galpões, pórticos metálicos, treliças, terças, contraventamentos, placas base, desenho 2D/3D, pranchas/PDF de fabricação, visualização/edição IFC/DWG e plugins AutoCAD/TecnoMetal.
 - **Comercial e gestão:** orçamentos e formação de preço, propostas comerciais, notas fiscais e planejamento de produção.
 - **BIM:** plugins para Navisworks, Revit e Tekla (Construchain).
-- **Web e APIs:** editor IFC no navegador, APIs REST (.NET 8) e painéis de monitoramento.
+- **Web e APIs:** editor IFC/BIM no navegador, APIs REST (.NET 8+) e painéis de monitoramento.
 
 <div align="center">
 
